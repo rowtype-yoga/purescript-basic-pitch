@@ -1,0 +1,9 @@
+{
+  "name": "purescript-basic-pitch",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@spotify/basic-pitch": "^1.0.1",
+    "@tensorflow/tfjs": "^3.21.0"
+  }
+}

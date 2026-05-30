@@ -1,0 +1,24 @@
+package:
+  name: basic-pitch
+  dependencies:
+    - aff
+    - arraybuffer-types
+    - arrays
+    - effect
+    - functions
+    - js-promise
+    - js-promise-aff
+    - newtype
+    - prelude
+  test:
+    main: Test.Main
+    dependencies:
+      - arraybuffer
+      - integers
+      - numbers
+      - spec
+      - spec-node
+workspace:
+  packageSet:
+    registry: 77.4.0
+  extraPackages: {}
